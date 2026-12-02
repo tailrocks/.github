@@ -169,7 +169,7 @@ use = "Tasks run in Muse Code."
 
 [review]
 max_rounds = 3
-codex = ["velnor-new", "taskrock"]
+codex = ["velnor-new", "taskrock", "micronaut-graphql-tools"]
 
 [[issue_type]]
 name = "Initiative"
@@ -309,3 +309,17 @@ auto_close_issue = true
 key = "roadmap"
 title = "Roadmap"
 kind = "portfolio"
+
+[[project]]
+key = "micronaut-graphql-tools"
+title = "Micronaut GraphQL Tools"
+kind = "delivery"
+repos = ["micronaut-graphql-tools"]
+
+[project.workflows]
+auto_add_sub_issues = true
+item_added = true
+item_closed = true
+pr_linked = true
+pr_merged = true
+auto_close_issue = true
