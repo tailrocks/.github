@@ -323,3 +323,17 @@ item_closed = true
 pr_linked = true
 pr_merged = true
 auto_close_issue = true
+
+[[project]]
+key = "trailrock"
+title = "trailrock"
+kind = "delivery"
+repos = ["trailrock"]
+
+[project.workflows]
+auto_add_sub_issues = true
+item_added = true
+item_closed = true
+pr_linked = true
+pr_merged = true
+auto_close_issue = true
