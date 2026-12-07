@@ -225,7 +225,7 @@ auto_close_issue = true
 key = "velnor"
 title = "Velnor"
 kind = "delivery"
-repos = ["velnor-new", "homebrew-tap"]
+repos = ["velnor-new", "homebrew-tap", "velnor-runners"]
 
 [project.workflows]
 auto_add_sub_issues = true
