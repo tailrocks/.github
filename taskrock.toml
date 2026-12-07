@@ -337,3 +337,17 @@ item_closed = true
 pr_linked = true
 pr_merged = true
 auto_close_issue = true
+
+[[project]]
+key = "weavelane"
+title = "weavelane"
+kind = "delivery"
+repos = ["weavelane"]
+
+[project.workflows]
+auto_add_sub_issues = true
+item_added = true
+item_closed = true
+pr_linked = true
+pr_merged = true
+auto_close_issue = true
