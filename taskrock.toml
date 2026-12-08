@@ -8,102 +8,102 @@ version = 1
 # Providers that run through a Codex profile (Kimi, Z.AI, MiniMax, MiMo, OpenRouter) use runtime codex
 # with that provider's own model ids.
 [routing]
-runtimes = ["claude", "codex", "agy", "muse", "grok", "opencode"]
+runtimes = ["claude", "codex", "agy", "muse", "grok"]
 visibility = "restricted"
 
 [[routing.subagent]]
 name = "tailrocks-accessibility-auditor"
-runtimes = ["claude", "codex", "agy", "muse", "grok", "opencode"]
+runtimes = ["claude", "codex", "agy", "muse", "grok"]
 can = ["review"]
 
 [[routing.subagent]]
 name = "tailrocks-architect"
-runtimes = ["claude", "codex", "agy", "muse", "grok", "opencode"]
+runtimes = ["claude", "codex", "agy", "muse", "grok"]
 can = ["build", "review"]
 
 [[routing.subagent]]
 name = "tailrocks-cicd-engineer"
-runtimes = ["claude", "codex", "agy", "muse", "grok", "opencode"]
+runtimes = ["claude", "codex", "agy", "muse", "grok"]
 can = ["build", "review"]
 
 [[routing.subagent]]
 name = "tailrocks-code-reviewer"
-runtimes = ["claude", "codex", "agy", "muse", "grok", "opencode"]
+runtimes = ["claude", "codex", "agy", "muse", "grok"]
 can = ["review"]
 
 [[routing.subagent]]
 name = "tailrocks-debugger"
-runtimes = ["claude", "codex", "agy", "muse", "grok", "opencode"]
+runtimes = ["claude", "codex", "agy", "muse", "grok"]
 can = ["build", "review"]
 
 [[routing.subagent]]
 name = "tailrocks-design-director"
-runtimes = ["claude", "codex", "agy", "muse", "grok", "opencode"]
+runtimes = ["claude", "codex", "agy", "muse", "grok"]
 can = ["build", "review"]
 
 [[routing.subagent]]
 name = "tailrocks-docs-researcher"
-runtimes = ["claude", "codex", "agy", "muse", "grok", "opencode"]
+runtimes = ["claude", "codex", "agy", "muse", "grok"]
 can = ["build", "review"]
 
 [[routing.subagent]]
 name = "tailrocks-docs-writer"
-runtimes = ["claude", "codex", "agy", "muse", "grok", "opencode"]
+runtimes = ["claude", "codex", "agy", "muse", "grok"]
 can = ["build", "review"]
 
 [[routing.subagent]]
 name = "tailrocks-frontend-engineer"
-runtimes = ["claude", "codex", "agy", "muse", "grok", "opencode"]
+runtimes = ["claude", "codex", "agy", "muse", "grok"]
 can = ["build", "review"]
 
 [[routing.subagent]]
 name = "tailrocks-locator"
-runtimes = ["claude", "codex", "agy", "muse", "grok", "opencode"]
+runtimes = ["claude", "codex", "agy", "muse", "grok"]
 can = ["build", "review"]
 
 [[routing.subagent]]
 name = "tailrocks-mechanic"
-runtimes = ["claude", "codex", "agy", "muse", "grok", "opencode"]
+runtimes = ["claude", "codex", "agy", "muse", "grok"]
 can = ["build", "review"]
 
 [[routing.subagent]]
 name = "tailrocks-perf-engineer"
-runtimes = ["claude", "codex", "agy", "muse", "grok", "opencode"]
+runtimes = ["claude", "codex", "agy", "muse", "grok"]
 can = ["build", "review"]
 
 [[routing.subagent]]
 name = "tailrocks-qa-engineer"
-runtimes = ["claude", "codex", "agy", "muse", "grok", "opencode"]
+runtimes = ["claude", "codex", "agy", "muse", "grok"]
 can = ["build", "review"]
 
 [[routing.subagent]]
 name = "tailrocks-sandbox-engineer"
-runtimes = ["claude", "codex", "agy", "muse", "grok", "opencode"]
+runtimes = ["claude", "codex", "agy", "muse", "grok"]
 can = ["build", "review"]
 
 [[routing.subagent]]
 name = "tailrocks-security-reviewer"
-runtimes = ["claude", "codex", "agy", "muse", "grok", "opencode"]
+runtimes = ["claude", "codex", "agy", "muse", "grok"]
 can = ["review"]
 
 [[routing.subagent]]
 name = "tailrocks-systems-engineer"
-runtimes = ["claude", "codex", "agy", "muse", "grok", "opencode"]
+runtimes = ["claude", "codex", "agy", "muse", "grok"]
 can = ["build", "review"]
 
 [[routing.subagent]]
 name = "tailrocks-test-reviewer"
-runtimes = ["claude", "codex", "agy", "muse", "grok", "opencode"]
+runtimes = ["claude", "codex", "agy", "muse", "grok"]
 can = ["review"]
 
 [[routing.subagent]]
 name = "tailrocks-ux-specialist"
-runtimes = ["claude", "codex", "agy", "muse", "grok", "opencode"]
+runtimes = ["claude", "codex", "agy", "muse", "grok"]
 can = ["build", "review"]
 
 [[routing.subagent]]
 name = "tailrocks-verifier"
-runtimes = ["claude", "codex", "agy", "muse", "grok", "opencode"]
+runtimes = ["claude", "codex", "agy", "muse", "grok"]
 can = ["review"]
 
 # Anthropic through Claude Code (runtime claude). Never Fable.
@@ -205,15 +205,15 @@ use = "Kimi rung 1, the only verified rung. The default Kimi Code builder and re
 # Z.AI GLM Coding Max through Codex (runtime codex; profile zai-codex, base_url api.z.ai/api/v1).
 [[routing.model]]
 name = "glm-5.3-flash"
-runtimes = ["codex", "opencode"]
+runtimes = ["codex"]
 efforts = ["low", "high", "max"]
-use = "GLM rung 1, the cheapest. The default GLM builder and reviewer; run it through the zai-codex profile. A reviewer must not use the builder's model. GLM-5.3-Flash and GLM-5.4 also run on opencode, the same ids. Rung numbers follow the provider that runs them."
+use = "GLM rung 1 of the zai-codex ladder, the cheapest. The default GLM builder and reviewer; run it through the zai-codex profile. A reviewer must not use the builder's model."
 
 [[routing.model]]
 name = "glm-5.4"
-runtimes = ["codex", "opencode"]
+runtimes = ["codex"]
 efforts = ["low", "high", "max"]
-use = "GLM rung 2. Pick it when glm-5.3-flash at max failed or the task spans modules. A reviewer must not use the builder's model. GLM-5.3-Flash and GLM-5.4 also run on opencode, the same ids. Rung numbers follow the provider that runs them."
+use = "GLM rung 2 of the zai-codex ladder. Pick it when glm-5.3-flash at max failed or the task spans modules. A reviewer must not use the builder's model."
 
 # MiniMax Token Plan through Codex (runtime codex; profile minimax-codex, base_url api.minimax.io/v1).
 [[routing.model]]
@@ -266,54 +266,19 @@ runtimes = ["codex"]
 efforts = ["low", "high", "xhigh"]
 use = "OpenRouter rung 5, the most expensive. Rare, with the reason in the plan. A reviewer must not use the builder's model."
 
-# OpenCode Go Plus through OpenCode (runtime opencode; profile opencode-go). Efforts come from the plan's own model list.
-[[routing.model]]
-name = "hy4-flash"
-runtimes = ["opencode"]
-efforts = ["high"]
-use = "OpenCode Go rung 1, the cheapest. The default OpenCode builder and reviewer; high is the only effort the plan lists. A reviewer must not use the builder's model."
+# Enable when the taskrock plugin for OpenCode is installed. Until then, opencode is not routed.
+# The removed OpenCode Go Plus ladder (runtime opencode; profile opencode-go), cheapest first, with its efforts:
+#   1. hy4-flash (high)
+#   2. deepseek-v4.1-flash (low, high, max)
+#   3. qwen3.8-flash (low, medium, xhigh)
+#   4. glm-5.3-flash (low, high, max)
+#   5. minimax-m3.1-flash (low, medium, high, xhigh, max)
+#   6. deepseek-v4-pro (high, max)
+#   7. minimax-m4 (low, medium, high, xhigh, max)
+#   8. glm-5.4 (low, high, max)
+#   9. qwen4-max (low, high, xhigh)
+#   10. kimi-k3.1-pro (low, high, max)
 
-[[routing.model]]
-name = "deepseek-v4.1-flash"
-runtimes = ["opencode"]
-efforts = ["low", "high", "max"]
-use = "OpenCode Go rung 2. Pick it when hy4-flash failed. A reviewer must not use the builder's model."
-
-[[routing.model]]
-name = "qwen3.8-flash"
-runtimes = ["opencode"]
-efforts = ["low", "medium", "xhigh"]
-use = "OpenCode Go rung 3. Pick it for a second opinion from another lab. A reviewer must not use the builder's model."
-
-[[routing.model]]
-name = "minimax-m3.1-flash"
-runtimes = ["opencode"]
-efforts = ["low", "medium", "high", "xhigh", "max"]
-use = "OpenCode Go rung 5. Pick it when the cheaper rungs failed. A reviewer must not use the builder's model."
-
-[[routing.model]]
-name = "deepseek-v4-pro"
-runtimes = ["opencode"]
-efforts = ["high", "max"]
-use = "OpenCode Go rung 6. Pick it for a larger task than the Flash models take. Efforts are only high and max. A reviewer must not use the builder's model."
-
-[[routing.model]]
-name = "minimax-m4"
-runtimes = ["opencode"]
-efforts = ["low", "medium", "high", "xhigh", "max"]
-use = "OpenCode Go rung 7. Pick it when M3.1 Flash at max failed. A reviewer must not use the builder's model."
-
-[[routing.model]]
-name = "qwen4-max"
-runtimes = ["opencode"]
-efforts = ["low", "high", "xhigh"]
-use = "OpenCode Go rung 9. Rare, with the reason in the plan. A reviewer must not use the builder's model."
-
-[[routing.model]]
-name = "kimi-k3.1-pro"
-runtimes = ["opencode"]
-efforts = ["low", "high", "max"]
-use = "OpenCode Go rung 10, the most expensive. Rare, with the reason in the plan. A reviewer must not use the builder's model."
 [review]
 max_rounds = 3
 codex = ["taskrock", "micronaut-graphql-tools"]
